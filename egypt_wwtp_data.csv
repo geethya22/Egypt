@@ -1,0 +1,12 @@
+No,Country,WWTP,Design capacity (m³/day),Volume generated (m³/day),Weight (%),TSS (mg/L),BOD (mg/L),COD (mg/L),N-NO3 (mg/L),T-N (mg/L),T-P (mg/L),PO4-P (mg/L),E.coli (MPN/100ml),F.C (CFU/100ml),pH,Temp (°C),EC (dS/m),TDS (mg/L),Reference
+1,EGY,Meet Abo El-koum,10000,10000,,30.5,28.6,45.4,,,,,,,7.38,21.62,,778.8,"Ayoub and El-Morsy, 2021"
+2,EGY,Hawamdya,20000,,,500,500,600,,,,,,,,,,,,,"Elawwad et al., 2024"
+3,EGY,Zenin,400000,400000,,,,,,,,,,,,,,,,"Badawy et al., 2023"
+4,EGY,Abu-Rawash,,,,,,,,,,,,,,,,,"Shaheen et al., 2019"
+5,EGY,Alexandria EWTP,,,,184,155,380,,,,,,"2.4 x 10^8",,,,1250,"El-Bestawy, 2008"
+6,EGY,Alexandria WWTP,,,,435,280,519,,,,,,"2.4 x 10^9",,,,1609,"El-Bestawy, 2008"
+7,EGY,New Cairo,250000,,,,,,,,,,,,,,,,"IFC, 2012"
+8,EGY,Bahr Al-Baqar,,,,,,"82.5",112.5,,,,,,,,,,2000,"Abd-Elaty et al., 2021"
+9,EGY,Shobrakhit (Mostanad),432000,432000,,,33.75,109.8,52.03,,,1.87,,"3.1 x 10^6",7.44,,,799,"Ashour et al., 2021"
+10,EGY,El-Rahmaniya (El-Gorn),86400,86400,,,33.75,105.3,20.01,,,0.87,,"1.1 x 10^6",7.35,,,726,"Ashour et al., 2021"
+11,EGY,Damanhur (El-Ginina),43200,43200,,,35.0,103.3,61.0,,,1.17,,"3.3 x 10^5",7.52,,,897,"Ashour et al., 2021"
